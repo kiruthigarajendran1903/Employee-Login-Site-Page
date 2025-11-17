@@ -1,0 +1,123 @@
+﻿
+
+
+@page
+@model EmployeeRazorPage.Pages.LoginModel
+@{
+    ViewData["Title"] = "Sign In";
+}
+
+<div class="d-flex justify-content-center align-items-center" style="min-height:100vh;">
+    <div class="card p-4 shadow-lg" style="width:350px; border-radius:15px; background:rgba(255,255,255,0.1);">
+        <h3 class="text-center mb-4 text-white">Sign In</h3>
+
+        <form method="post" onsubmit="return validateForm();">
+            <div class="form-group mb-3">
+                <input asp-for="Username" class="form-control text-center" placeholder="Username" style="border-radius:20px;" />
+            </div>
+            <div class="form-group mb-3">
+                <input asp-for="Password" class="form-control text-center" type="password" placeholder="Password" style="border-radius:20px;" />
+            </div>
+            <button type="submit" class="btn btn-light w-100" style="border-radius:20px;">LOGIN</button>
+        </form>
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger text-center mt-3">@TempData["ErrorMessage"]</div>
+        }
+    </div>
+</div>
+<style>
+    body {
+        background: linear-gradient(135deg, #f6d365, #fda085); /* warm sunset */
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        border-radius: 20px !important;
+        padding: 35px !important;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+        }
+
+    h3 {
+        background: linear-gradient(90deg, #ff6a00, #ffb347);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-align: center;
+        text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+    }
+
+
+
+    input.form-control {
+        background: rgba(255, 255, 255, 0.25);
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        color: #fff;
+        font-weight: 500;
+        box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+        transition: all 0.3s ease;
+    }
+
+        input.form-control:focus {
+            background: rgba(255, 255, 255, 0.45);
+            color: #333;
+            border: 2px solid #ff7e5f;
+            outline: none;
+            box-shadow: 0 0 10px rgba(255, 126, 95, 0.7);
+        }
+
+    button.btn-light {
+        background: #ff7e5f;
+        color: #fff;
+        font-weight: 600;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        border: none;
+    }
+
+        button.btn-light:hover {
+            background: #feb47b;
+            transform: scale(1.05);
+        }
+
+    .alert {
+        background: rgba(255, 69, 58, 0.4);
+        color: #fff;
+        border: none;
+        font-weight: 500;
+    }
+
+    /* Center vertically and horizontally */
+    .d-flex {
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+
+@section Scripts {
+    <script>
+        function validateForm() {
+            const user = document.querySelector('[name="Username"]').value.trim();
+            const pass = document.querySelector('[name="Password"]').value.trim();
+            if (!user || !pass) {
+                alert('Please enter both username and password');
+                return false;
+            }
+            return true;
+        }
+    </script>
+}
+
+

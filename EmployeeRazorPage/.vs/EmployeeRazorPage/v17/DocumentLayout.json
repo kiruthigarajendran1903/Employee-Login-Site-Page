@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\home.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\home.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|c:\\users\\kiruthiga\\desktop\\employeeloginweb application\\employeerazorpage\\employeerazorpage\\employeerazorpage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1FD7B075-7524-4A6B-94CD-6BDE31799E39}|EmployeeRazorPage\\EmployeeRazorPage.csproj|solutionrelative:employeerazorpage\\employeerazorpage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\appsettings.json",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\appsettings.json",
+              "RelativeToolTip": "EmployeeRazorPage\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T16:56:06.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Login.cshtml",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T18:41:21.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Home.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\Home.cshtml",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Home.cshtml",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\Home.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T18:44:35.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\Login.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T18:42:58.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Home.cshtml.cs",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\Home.cshtml.cs",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Home.cshtml.cs",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\Home.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T18:45:44.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Program.cs",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Program.cs",
+              "RelativeToolTip": "EmployeeRazorPage\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T17:15:24.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAA0AAAAAMzMzMzMbwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T17:18:16.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T17:16:12.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeRazorPage\\Properties\\launchSettings.json",
+              "ViewState": "AQIAABIAAAAAAAAAAAAkwCMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T18:56:15.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "EmployeeRazorPage\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T17:17:42.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\appsettings.Development.json",
+              "RelativeToolTip": "EmployeeRazorPage\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T18:56:03.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Models\\User.cs",
+              "RelativeToolTip": "EmployeeRazorPage\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:33:42.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeRazorPage\\Models\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:33:10.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeRazorPage.csproj",
+              "DocumentMoniker": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\EmployeeRazorPage.csproj",
+              "RelativeDocumentMoniker": "EmployeeRazorPage\\EmployeeRazorPage.csproj",
+              "ToolTip": "C:\\Users\\KIRUTHIGA\\Desktop\\EmployeeLoginWeb Application\\EmployeeRazorPage\\EmployeeRazorPage\\EmployeeRazorPage.csproj",
+              "RelativeToolTip": "EmployeeRazorPage\\EmployeeRazorPage.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T16:34:03.417Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 8,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

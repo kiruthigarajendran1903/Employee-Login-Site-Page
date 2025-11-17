@@ -1,0 +1,112 @@
+step 1- created db in sql and wrote query CREATE DATABASE EmployeesDataDB;
+USE EmployeesDataDB;
+
+CREATE TABLE [Users] (
+    [Id] INT IDENTITY(1,1) PRIMARY KEY,
+    [Username] NVARCHAR(100) NOT NULL UNIQUE,
+    [Password] NVARCHAR(200) NOT NULL
+    -- For demo only: storing plain password. Use hashing in production.
+);
+
+CREATE TABLE [Employees] (
+    [Id] INT IDENTITY(1,1) PRIMARY KEY,
+    [EmployeeId] NVARCHAR(50) NOT NULL,
+    [Name] NVARCHAR(200) NOT NULL,
+    [Salary] DECIMAL(18,2) NOT NULL
+);
+
+INSERT INTO [Users] ([Username], [Password])
+VALUES ('admin', 'admin123');
+
+
+INSERT INTO [Employees] ([EmployeeId], [Name], [Salary]) VALUES
+('E001','Alice',50000.00),
+('E002','Bob',45000.00),
+('E003','Carol',60000.00);
+
+SELECT * FROM Users;
+
+SELECT * FROM Employees;step 2: created core api without uncheck https step3: insttaled nugetpackages :ef core sql server, ef core tools, jwt bearer. step 4; created models without seperated folder called models. created user and employee class inside models step 5: created sepearted folder called data step 6: created class named employeedbcontext and added conection string only and default connection name changed as emploeeApp step 7:registeres inside program.cs. till now i have done these things .
+
+
+
+
+
+
+
+
+
+
+=====================================
+EMployee Controller:
+using Microsoft.AspNetCore.Mvc;
+using EmployeeDataDbAPI.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace EmployeeDataDbAPI.Controllers
+{
+    [ApiController]
+    [Route("api/[controller]")]
+    public class EmployeesController : ControllerBase
+    {
+        private readonly EmployeeDbContext _db;
+
+        public EmployeesController(EmployeeDbContext db)
+        {
+            _db = db;
+        }
+
+        // GET: api/employees
+        [HttpGet]
+        public async Task<IActionResult> GetAllEmployees()
+        {
+            var employees = await _db.Employees.ToListAsync();
+            return Ok(employees);
+        }
+
+        // GET: api/employees/{id}
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetEmployeeById(int id)
+        {
+            var employee = await _db.Employees.FindAsync(id);
+            if (employee == null)
+                return NotFound(new { message = "Employee not found" });
+
+            return Ok(employee);
+        }
+
+        // POST: api/employees
+        [HttpPost]
+        public async Task<IActionResult> AddEmployee(Employee employee)
+        {
+            _db.Employees.Add(employee);
+            await _db.SaveChangesAsync();
+            return CreatedAtAction(nameof(GetEmployeeById), new { id = employee.Id }, employee);
+        }
+
+        // PUT: api/employees/{id}
+        [HttpPut("{id}")]
+        public async Task<IActionResult> UpdateEmployee(int id, Employee employee)
+        {
+            if (id != employee.Id)
+                return BadRequest();
+
+            _db.Entry(employee).State = EntityState.Modified;
+            await _db.SaveChangesAsync();
+            return NoContent();
+        }
+
+        // DELETE: api/employees/{id}
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteEmployee(int id)
+        {
+            var employee = await _db.Employees.FindAsync(id);
+            if (employee == null)
+                return NotFound();
+
+            _db.Employees.Remove(employee);
+            await _db.SaveChangesAsync();
+            return NoContent();
+        }
+    }
+}

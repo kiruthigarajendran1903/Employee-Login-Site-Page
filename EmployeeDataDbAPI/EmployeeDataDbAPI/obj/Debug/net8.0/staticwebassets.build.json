@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "3RNqhaay7Rf2gULsMTIkFoL7u0P34N1sEGHfXWEtmGE=",
+  "Source": "EmployeeDataDbAPI",
+  "BasePath": "_content/EmployeeDataDbAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
